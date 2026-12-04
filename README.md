@@ -6,6 +6,8 @@ My research focuses on robotic motion planning, learning from demonstration, and
 
 Outside of research, I enjoy basketball, movies, and TV series. :basketball: :movie_camera: :tv: :robot:
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=chenjq16&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
+
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=chenjq16&layout=donut&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
