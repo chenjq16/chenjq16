@@ -6,7 +6,7 @@ My research focuses on robotic motion planning, learning from demonstration, and
 
 Outside of research, I enjoy basketball, movies, and TV series. :basketball: :movie_camera: :tv: :robot:
 
-[![Top Langs](https://github-readme-stats-rouge-zeta.vercel.app/api/top-langs/?username=chenjq16&layout=donut&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=chenjq16&layout=donut&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
 **chenjq16/chenjq16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
