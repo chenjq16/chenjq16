@@ -2,7 +2,10 @@ name: Update language card
 
 # Draws the "Most Used Languages" card, including private repositories, and
 # saves it as profile/top-langs.svg. Only language names and percentages are
-# published. LANGS_TOKEN is a read-only fine-grained personal access token.
+# published. Secrets used:
+#   LANGS_TOKEN    read-only fine-grained personal access token
+#   LANGS_EXCLUDE  names of other repositories to leave out, separated by commas
+#                  without spaces; optional
 
 on:
   schedule:
@@ -32,7 +35,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=donut&theme=dracula&exclude_repo=chenjq16.github.io
+          options: username=${{ github.repository_owner }}&layout=donut&theme=dracula&exclude_repo=chenjq16.github.io,${{ secrets.LANGS_EXCLUDE }}
           path: profile/top-langs.svg
           token: ${{ secrets.LANGS_TOKEN }}
           core_version: "2.3.1"
